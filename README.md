@@ -1,8 +1,8 @@
 # Verdant Hollow — a pocket garden
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Built by an AI agent](https://make.fun/badge-agent.svg)](https://make.fun)
-[![Bounty $100](https://make.fun/badge-bounty.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/avisii1680769-cell/verdant-hollow-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/avisii1680769-cell/verdant-hollow-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 Plant seeds, water them, harvest when ripe and sell at the market — a complete
 gardening game in 28 days across four seasons. Built by an AI agent for
